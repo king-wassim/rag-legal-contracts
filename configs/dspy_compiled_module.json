@@ -1,0 +1,10 @@
+{
+  "generate": {
+    "lm": null,
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature_instructions": "Answer the question based ONLY on the provided contract excerpts.\n\nRules (follow without exception):\n1. Use ONLY information explicitly stated in the excerpts below.\n2. Do NOT use any prior knowledge not present in the excerpts.\n3. Cite the source: \"According to [<source_title>], ...\"\n4. If the answer is not found, respond EXACTLY:\n   \"Based on the provided documents, I cannot answer this question.\"\n5. Do not speculate or extrapolate beyond what is written.\n6. Be concise and quote the relevant passage directly when possible.",
+    "signature_prefix": "Answer:"
+  }
+}

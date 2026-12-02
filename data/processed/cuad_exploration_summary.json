@@ -1,0 +1,19 @@
+{
+  "dataset": "CUAD (theatticusproject/cuad-qa)",
+  "total_qa_pairs": 26632,
+  "train_qa_pairs": 22450,
+  "test_qa_pairs": 4182,
+  "unique_documents": 510,
+  "avg_qa_per_doc": 52.2,
+  "answered_qa": 12424,
+  "unanswered_qa": 14208,
+  "answered_pct": 46.7,
+  "avg_doc_length_chars": 52563,
+  "median_doc_length_chars": 33143,
+  "avg_doc_length_tokens_est": 13141,
+  "docs_over_8192_tokens": 258,
+  "docs_over_8192_tokens_pct": 50.6,
+  "exact_duplicate_groups": 1,
+  "exploitable_docs_pct": 96.3,
+  "clause_categories": 449
+}

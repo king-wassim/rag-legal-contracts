@@ -1,0 +1,59 @@
+# ============================================================
+# RAG Professional Project – Dependencies
+# Python 3.11.x — versions résolues sans conflits
+# Stratégie : laisser pip résoudre les sous-dépendances librement,
+# on fixe uniquement les packages de premier niveau.
+# ============================================================
+
+# --- Core RAG Framework ---
+langchain==0.3.25
+langchain-community==0.3.25
+
+# --- LLM Providers ---
+groq==0.11.0
+ollama==0.3.3
+
+# --- Embeddings & NLP ---
+sentence-transformers==3.4.1
+
+# --- Vector Stores ---
+chromadb==0.5.23
+qdrant-client==1.12.0
+# langchain-chroma : paquet optionnel (séparé depuis LangChain 0.2+)
+# Si disponible, utilisé à la place de langchain_community.vectorstores.Chroma
+# pip install langchain-chroma
+# langchain-chroma>=0.1.0
+
+# --- Document Loading ---
+pypdf==5.1.0
+
+# --- Retrieval – Hybrid Search ---
+rank-bm25==0.2.2
+
+# --- Evaluation ---
+# ragas installé séparément après les autres (conflits huggingface-hub)
+# voir instructions dans README
+
+# --- DSPy ---
+# dspy installé séparément (voir instructions)
+
+# --- API ---
+fastapi==0.115.4
+uvicorn==0.32.0
+pydantic==2.9.2
+
+# --- App / Demo ---
+streamlit==1.39.0
+
+# --- Utilities ---
+python-dotenv==1.0.1
+numpy<2.0
+pandas==2.2.3
+tqdm==4.66.6
+loguru==0.7.2
+
+# --- Notebooks ---
+jupyter==1.1.1
+ipykernel==6.29.5
+matplotlib==3.9.2
+seaborn==0.13.2

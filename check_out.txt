@@ -1,0 +1,6 @@
+C:\Users\wassi\Documents\38-RAG\venv\Lib\site-packages\pydantic\_internal\_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: module 'litellm' has no attribute '__version__'

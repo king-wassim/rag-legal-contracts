@@ -1,0 +1,23 @@
+{
+  "phase": "Phase 4",
+  "model_name": "all-MiniLM-L6-v2",
+  "model_dim": 384,
+  "model_params_m": 22,
+  "model_size_mb": 90,
+  "mteb_retrieval": 49.5,
+  "collection_name": "cuad_chunks",
+  "persist_dir": "C:\\Users\\wassi\\Documents\\38-RAG\\data\\vectorstore\\chroma",
+  "n_chunks_indexed": 35357,
+  "index_size_mb": 342.7,
+  "indexing_time_sec": 1158.3,
+  "eval_time_sec": 13.0,
+  "pipeline_time_sec": 1172.2,
+  "n_pairs_evaluated": 150,
+  "recalls": {
+    "1": 0.38,
+    "3": 0.5333,
+    "5": 0.6333
+  },
+  "baseline_recall5": 0.633,
+  "delta_recall5": 0.0003
+}

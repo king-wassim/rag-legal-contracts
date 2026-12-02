@@ -1,0 +1,368 @@
+{
+  "n_total": 20,
+  "n_evaluated": 20,
+  "n_answered": 13,
+  "n_refused": 7,
+  "n_in_context": 7,
+  "n_errors": 0,
+  "answer_in_context_rate": 0.35,
+  "refusal_rate": 0.35,
+  "avg_top_score": 0.4994,
+  "per_category": {
+    "Affiliate License-Licensor": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "Revenue/Profit Sharing": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    },
+    "Cap On Liability": {
+      "n": 1,
+      "refused": 1,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 1.0
+    },
+    "Non-Transferable License": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "Exclusivity": {
+      "n": 2,
+      "refused": 1,
+      "in_context": 1,
+      "answer_in_context_rate": 0.5,
+      "refusal_rate": 0.5
+    },
+    "Audit Rights": {
+      "n": 1,
+      "refused": 1,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 1.0
+    },
+    "Non-Compete": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "License Grant": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "Expiration Date": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    },
+    "Post-Termination Services": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "Effective Date": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    },
+    "Liquidated Damages": {
+      "n": 2,
+      "refused": 2,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 1.0
+    },
+    "Renewal Term": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 0.0
+    },
+    "Non-Disparagement": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    },
+    "Third Party Beneficiary": {
+      "n": 1,
+      "refused": 1,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 1.0
+    },
+    "Ip Ownership Assignment": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    },
+    "Covenant Not To Sue": {
+      "n": 1,
+      "refused": 1,
+      "in_context": 0,
+      "answer_in_context_rate": 0.0,
+      "refusal_rate": 1.0
+    },
+    "Anti-Assignment": {
+      "n": 1,
+      "refused": 0,
+      "in_context": 1,
+      "answer_in_context_rate": 1.0,
+      "refusal_rate": 0.0
+    }
+  },
+  "per_pair": [
+    {
+      "index": 0,
+      "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensor\" that should be reviewed by a lawye",
+      "gold": "Accordingly, (i) with respect to RemainCo's right and interest in and to the Shared Library Materials, RemainCo, for its",
+      "answer": "**Parts of the contract that a lawyer should review for “Affiliate License‑Licensor” issues**\n\n| Excerpt | Relevant clause | What it says |\n|---------|-----------------|--------------|\n| **[1]** | “Sp",
+      "source": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "category": "Affiliate License-Licensor",
+      "top_score": 0.4989,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 1,
+      "question": "Highlight the parts (if any) of this contract related to \"Revenue/Profit Sharing\" that should be reviewed by a lawyer. D",
+      "gold": "In addition to the Retainer Fee, Tournament Bonuses and Money List Bonuses set forth in Paragraphs 8, 9 and 10 above, TP",
+      "answer": "**Revenue/Profit‑Sharing Provisions to Review**\n\n1. **Royalty Compensation**  \n   - *“TPC agrees to pay Consolidated Artists on behalf of Ogle royalty compensation of ten percent (10%) of the net sale",
+      "source": "TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT",
+      "category": "Revenue/Profit Sharing",
+      "top_score": 0.4472,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 2,
+      "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details",
+      "gold": "IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES RESULTING FROM THE LICENSE ",
+      "answer": "Based on the provided documents, I cannot answer this question.",
+      "source": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement",
+      "category": "Cap On Liability",
+      "top_score": 0.4417,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 3,
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Transferable License\" that should be reviewed by a lawyer.",
+      "gold": "Company will not sublicense pass-through or otherwise grant to any third parties the rights granted to Company hereunder",
+      "answer": "",
+      "source": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "category": "Non-Transferable License",
+      "top_score": 0.4139,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 4,
+      "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is ",
+      "gold": "During the Exclusive Roundup Sale Period, neither Monsanto nor any of its Affiliates shall, directly or indirectly throu",
+      "answer": "Based on the provided documents, I cannot answer this question.",
+      "source": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT",
+      "category": "Exclusivity",
+      "top_score": 0.5485,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 5,
+      "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is ",
+      "gold": "Party A irrevocably undertakes that Party A will take Party B as its exclusive and sole partner to provide the business ",
+      "answer": "**Exclusivity provisions that a lawyer should review**\n\n- **Clause 2.1 – Exclusive Cooperation**  \n  “Party A irrevocably undertakes that Party A will take Party B as its exclusive and sole partner to",
+      "source": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "category": "Exclusivity",
+      "top_score": 0.5248,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 6,
+      "question": "Highlight the parts (if any) of this contract related to \"Audit Rights\" that should be reviewed by a lawyer. Details: Do",
+      "gold": "MediaNet shall permit Member Provider or its designees reasonable access during normal business hours and, upon request,",
+      "answer": "Based on the provided documents, I cannot answer this question.",
+      "source": "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT",
+      "category": "Audit Rights",
+      "top_score": 0.4227,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 7,
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is ",
+      "gold": "The Agent covenants and agrees that during the Noncompetition Period, the Agent will not, nor will it permit any Affilia",
+      "answer": "**Non‑Compete Clauses to Review**\n\n- **Monsanto’s Covenant**  \n  According to [1], Monsanto covenants that during the Non‑Competition Period it will not, nor will it permit any Affiliate to, “directly",
+      "source": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT",
+      "category": "Non-Compete",
+      "top_score": 0.5204,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 8,
+      "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: D",
+      "gold": "We grant to you, upon the terms and conditions contained in this Agreement, the exclusive right to establish and operate",
+      "answer": "According to [2], the franchisee is granted a license to use the franchisor’s intellectual property:  \n\n> “You hereby grant us a security interest in and to all equipment, furniture, fixtures, invento",
+      "source": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1",
+      "category": "License Grant",
+      "top_score": 0.5445,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 9,
+      "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details:",
+      "gold": "This Agreement shall become effective as of the Effective Date and shall continue to be in full force and effect for so ",
+      "answer": "**Clause to review for expiration information**\n\n- **Source: PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement – Article 7. TERM AND TERMINATION**\n\n  > “This Agreement shal",
+      "source": "PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement",
+      "category": "Expiration Date",
+      "top_score": 0.4999,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 10,
+      "question": "Highlight the parts (if any) of this contract related to \"Post-Termination Services\" that should be reviewed by a lawyer",
+      "gold": "Subject to subsections (i)-(iii) of this Section 5.1(a), each Party agrees that prior to the date that is six (6) months",
+      "answer": "**Post‑Termination Services – What the excerpts say**\n\n- **No post‑termination obligations are set out.**  \n  According to [1], Section 7.2 *Effect of Termination* states:  \n  “In the event of any ter",
+      "source": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT",
+      "category": "Post-Termination Services",
+      "top_score": 0.4942,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 11,
+      "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: ",
+      "gold": "This Contract shall take effect after it is approved by the Examination and Approval Authority.",
+      "answer": "**Parts of the contract that a lawyer should review regarding the “Effective Date”**\n\n1. **Definition of Effective Date**  \n   *Article 10* – “Effective Date” means the effective date of this Contract",
+      "source": "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT",
+      "category": "Effective Date",
+      "top_score": 0.4885,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 12,
+      "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Detai",
+      "gold": "In the event of any breach of Sections 9.1 through 9.3, including without limitation, any actions by stockholders of Qua",
+      "answer": "**Liquidated Damages Clause**\n\n- **Section 9.4 – Penalty for Breach**  \n  “In the event of any breach of Sections 9.1 through 9.3, ... Sekisui shall be entitled to liquidated damages in the amount of ",
+      "source": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+      "category": "Liquidated Damages",
+      "top_score": 0.4727,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 13,
+      "question": "Highlight the parts (if any) of this contract related to \"Renewal Term\" that should be reviewed by a lawyer. Details: Wh",
+      "gold": "This Agreement shall continue in effect from the Effective Date for a one (1) year period, unless earlier terminated as ",
+      "answer": "**Key renewal‑related provisions to review**\n\n- **Automatic renewal**:  \n  “...and thereafter shall renew automatically for successive one (1) year periods unless either party gives the other party at",
+      "source": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+      "category": "Renewal Term",
+      "top_score": 0.5216,
+      "refused": false,
+      "in_context": false
+    },
+    {
+      "index": 14,
+      "question": "Highlight the parts (if any) of this contract related to \"Non-Disparagement\" that should be reviewed by a lawyer. Detail",
+      "gold": "(iii) Auriemma publicly disparages Berkshire and/ or its products.",
+      "answer": "**Relevant clause(s) concerning non‑disparagement**\n\n- **[3]** “or (iii) Auriemma publicly disparages Berkshire and/ or its products.”\n\n**Interpretation**\n\nAccording to the excerpt, the agreement expr",
+      "source": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement",
+      "category": "Non-Disparagement",
+      "top_score": 0.4658,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 15,
+      "question": "Highlight the parts (if any) of this contract related to \"Third Party Beneficiary\" that should be reviewed by a lawyer. ",
+      "gold": "Other than Affiliates of a Party, nothing expressed or implied in this IP Agreement is intended or will be construed to ",
+      "answer": "Based on the provided documents, I cannot answer this question.",
+      "source": "GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.",
+      "category": "Third Party Beneficiary",
+      "top_score": 0.4451,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 16,
+      "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. ",
+      "gold": "Recipient hereby assigns and agrees to assign all Recipient's rights in any Intellectual Property to the Company. Recipi",
+      "answer": "**Key clauses that a lawyer should review for IP ownership assignment**\n\n1. **Assignment of all Intellectual Property to the Company**  \n   *“Recipient further acknowledges and agrees that all new dis",
+      "source": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT",
+      "category": "Ip Ownership Assignment",
+      "top_score": 0.5971,
+      "refused": false,
+      "in_context": true
+    },
+    {
+      "index": 17,
+      "question": "Highlight the parts (if any) of this contract related to \"Covenant Not To Sue\" that should be reviewed by a lawyer. Deta",
+      "gold": "Integrity recognizes TL's title to the                   TL Trademarks and will not at any time do or suffer to be done ",
+      "answer": "Based on the provided documents, I cannot answer this question.",
+      "source": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+      "category": "Covenant Not To Sue",
+      "top_score": 0.4868,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 18,
+      "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Detai",
+      "gold": "Except as otherwise agreed hereunder, if Party A or its subsidiaries fail to pay the Service Fee in full on schedule acc",
+      "answer": "**Liquidated Damages Clauses to Review**\n\n- **Service‑Fee Payment** – The contract imposes liquidated damages on Party A (or its subsidiaries) for late payment of the Service Fee:  \n  “*…shall, in add",
+      "source": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "category": "Liquidated Damages",
+      "top_score": 0.6232,
+      "refused": true,
+      "in_context": false
+    },
+    {
+      "index": 19,
+      "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details:",
+      "gold": "This Agreement or any rights or obligations granted hereunder may not be assigned by ABW without the prior written conse",
+      "answer": "**Relevant clause for review**\n\n- **Section 10 – Assignment** (Source: [3])  \n  > “This Agreement or any rights or obligations granted hereunder may not be assigned by ABW without the prior written co",
+      "source": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1",
+      "category": "Anti-Assignment",
+      "top_score": 0.5303,
+      "refused": false,
+      "in_context": true
+    }
+  ],
+  "eval_time_sec": 247.5,
+  "sample_size": 20,
+  "seed": 42,
+  "model_embedding": "all-MiniLM-L6-v2",
+  "model_llm": "openai/gpt-oss-20b",
+  "retrieval_k": 5,
+  "baseline_recall5": 0.633
+}

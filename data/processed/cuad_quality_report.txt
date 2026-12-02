@@ -1,0 +1,85 @@
+============================================================
+  CUAD – RAPPORT DE QUALITÉ DU CORPUS
+============================================================
+
+────────────────────────────────────────────────────────────
+  1. Chargement des données
+────────────────────────────────────────────────────────────
+  Train Q/R pairs                       : 22,450
+  Test  Q/R pairs                       : 4,182
+  Total Q/R pairs                       : 26,632
+
+────────────────────────────────────────────────────────────
+  2. Documents uniques
+────────────────────────────────────────────────────────────
+  Documents uniques                     : 510
+  Moy. Q/R par document                 : 52.2
+  Min Q/R par document                  : 41
+  Max Q/R par document                  : 112
+
+────────────────────────────────────────────────────────────
+  3. Réponses annotées
+────────────────────────────────────────────────────────────
+  Avec réponse                          : 12,424  (46.7%)
+  Sans réponse (unanswerable)           : 14,208  (53.3%)
+  → Utilisables pour refus explicite RAG: 14208
+  Moy. longueur réponse (chars)         : 263
+  Max longueur réponse (chars)          : 3884
+
+────────────────────────────────────────────────────────────
+  4. Longueur des documents
+────────────────────────────────────────────────────────────
+  Moy. longueur (chars)                 : 52,563
+  Méd. longueur (chars)                 : 33,143
+  Min longueur (chars)                  : 645
+  Max longueur (chars)                  : 338,211
+  Moy. longueur (tokens)                : 13,141
+  Méd. longueur (tokens)                : 8,286
+  Docs > 8192 tokens (hors ctx LLM)     : 258 / 510  (50.6%)
+  → Chunking obligatoire pour ces docs  : 258
+
+────────────────────────────────────────────────────────────
+  5. Détection de doublons
+────────────────────────────────────────────────────────────
+  Hashes distincts                      : 509
+  Groupes de doublons exacts            : 1
+  Doublons détectés :
+    23255988c8f3… → ['ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)', 'ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT']
+  Q/R avec ID dupliqué                  : 0  ✓
+
+────────────────────────────────────────────────────────────
+  6. Qualité du texte
+────────────────────────────────────────────────────────────
+  Documents analysés                    : 510
+  Documents exploitables                : 491  (96.3%)
+  Documents bruyants                    : 19  (3.7%)
+
+  Moy. alpha ratio     (cible ≥ 0.60)   : 0.761
+  Moy. short-line ratio(cible ≤ 0.30)   : 0.024
+  Moy. non-ASCII ratio (cible ≤ 0.05)   : 0.0003
+
+  Documents bruyants (19) :
+    [LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMEN]
+      alpha=0.57  short=0.00  non_ascii=0.000  words=5998
+    [LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEM]
+      alpha=0.54  short=0.04  non_ascii=0.000  words=12890
+    [GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIAT]
+      alpha=0.46  short=0.03  non_ascii=0.000  words=2765
+    [ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION]
+      alpha=0.55  short=0.00  non_ascii=0.000  words=2588
+    [SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).]
+      alpha=0.49  short=0.00  non_ascii=0.000  words=3435
+
+============================================================
+  VERDICT GLOBAL
+============================================================
+  Qualité texte                         : 96.3% exploitable
+  Doublons                              : 1 groupes à traiter
+  Besoin de chunking                    : Oui — 258/510 docs dépassent 8192 tokens
+  Paires unanswerable                   : 14,208 → utiles pour évaluation refus
+
+  ACTIONS RECOMMANDÉES POUR PHASE 2 (Ingestion) :
+    1. Dédupliquer les 510 contextes uniques avant indexation
+    2. Chunker les documents > 512 tokens (Phase 3)
+    3. Conserver les paires unanswerable pour val set
+============================================================

@@ -1,0 +1,58 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+*.key
+*.pem
+
+# ── Python ────────────────────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data — raw (trop lourd, non reproductible sans download) ──────────────────
+data/raw/
+
+# ── Data — vectorstore (reconstruit via run_indexing.py) ─────────────────────
+data/vectorstore/
+
+# ── Data — processed (reconstruit via scripts) ────────────────────────────────
+# On garde les rapports JSON (résultats d'évaluation) mais pas les chunks lourds
+data/processed/chunks.json
+data/processed/documents.json
+
+# ── Checkpoints (temporaires, ne pas versionner) ─────────────────────────────
+data/checkpoints/
+
+# ── Modèles locaux ────────────────────────────────────────────────────────────
+local_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Kiro ──────────────────────────────────────────────────────────────────────
+.kiro/

@@ -1,0 +1,11 @@
+# ============================================================
+# requirements-eval.txt
+# Packages d'évaluation — installer APRÈS requirements.txt
+# Ces packages ont des conflits huggingface-hub résolus
+# automatiquement si on les installe en dernier.
+# ============================================================
+
+# pip install -r requirements-eval.txt
+
+ragas==0.2.3
+datasets==2.21.0

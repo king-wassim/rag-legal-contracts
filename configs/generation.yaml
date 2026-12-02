@@ -1,0 +1,78 @@
+# configs/generation.yaml – Paramètres du pipeline de génération (Phase 5+)
+#
+# Ce fichier centralise tous les paramètres configurables de la génération.
+# Les scripts lisent ce fichier ou utilisent les valeurs de .env.
+# Pour changer de modèle LLM ou ajuster temperature/max_tokens, modifier ici.
+
+# ── LLM Groq ──────────────────────────────────────────────────────────────────
+llm:
+  # Modèle retenu Phase 5 (disponible sur plan gratuit Groq, novembre 2026)
+  # Alternatives testées : llama-3.1-8b-instant (non disponible sur ce compte)
+  model_name: "openai/gpt-oss-20b"
+
+  # Déterminisme strict — obligatoire pour le domaine juridique
+  # (reproductibilité des réponses, audit possible)
+  temperature: 0.0
+
+  # Limite de tokens pour la réponse générée
+  # Justification : réponse juridique concise + citation ≈ 100-400 tokens
+  # 1024 laisse de la marge sans risquer le "meubling"
+  max_tokens: 1024
+
+  # Clé API lue depuis .env (GROQ_API_KEY)
+  # Ne jamais mettre la clé ici directement
+  api_key_env: "GROQ_API_KEY"
+
+  # Rate limit plan gratuit Groq : ~6 000 tokens/min
+  # Pause inter-appel pour l'évaluation batch
+  inter_call_sleep_sec: 1.5
+
+  # Retry backoff exponentiel sur RateLimitError
+  max_retries: 3
+
+# ── Prompt template ───────────────────────────────────────────────────────────
+prompt:
+  # Format de citation attendu dans la réponse
+  citation_format: "According to [<source_title>], ..."
+
+  # Phrase de refus exacte (détection dans _is_refusal())
+  refusal_phrase: "Based on the provided documents, I cannot answer this question."
+
+  # Marqueurs de refus détectés (substring match insensible à la casse)
+  refusal_markers:
+    - "cannot answer this question"
+    - "cannot answer based on"
+    - "not mentioned in"
+    - "not found in"
+    - "no information"
+    - "i cannot find"
+    - "does not contain"
+    - "not provided in"
+
+# ── Évaluation génération ─────────────────────────────────────────────────────
+evaluation:
+  # Résultats mesurés Phase 5 (20 paires, seed=42, 2026-11-16)
+  sample_size: 20
+  seed: 42
+
+  # Métriques mesurées
+  answer_in_context_rate: 0.40    # objectif : ≥ 0.80 (Phase 6+ : reranking)
+  refusal_rate: 0.40
+  avg_top_score: 0.4994
+
+  # Plafond théorique du retrieval
+  # answer_in_context_rate ≤ recall@5 (retrieval) = 0.633
+  retrieval_ceiling: 0.633
+
+  # Fidélité conditionnelle (quand retrieval réussit)
+  # 8/12 réponses non-refusées contiennent le gold = 66.7%
+  conditional_faithfulness: 0.667
+
+  # Rapport sauvegardé
+  report_path: "data/processed/generation_report.json"
+
+# ── Migration production ──────────────────────────────────────────────────────
+# En production, remplacer groq par openai ou azure selon le contrat SLA
+production:
+  provider: "groq"       # groq | openai | azure | ollama
+  # swap : changer model_name + provider, interface LangChain reste identique

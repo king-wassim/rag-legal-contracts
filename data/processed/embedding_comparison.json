@@ -1,0 +1,30 @@
+[
+  {
+    "model_name": "all-MiniLM-L6-v2",
+    "recalls": {
+      "1": 0.38,
+      "3": 0.5333333333333333,
+      "5": 0.6333333333333333
+    },
+    "encode_time_chunks": 231.75888540013693,
+    "encode_time_queries": 1.4085345000494272,
+    "total_time": 233.16741990018636,
+    "n_pairs": 150,
+    "n_chunks_indexed": 5688,
+    "vector_dim": 384
+  },
+  {
+    "model_name": "BAAI/bge-base-en-v1.5",
+    "recalls": {
+      "1": 0.29333333333333333,
+      "3": 0.54,
+      "5": 0.6
+    },
+    "encode_time_chunks": 1347.909688499989,
+    "encode_time_queries": 8.819918899796903,
+    "total_time": 1356.729607399786,
+    "n_pairs": 150,
+    "n_chunks_indexed": 5688,
+    "vector_dim": 768
+  }
+]
